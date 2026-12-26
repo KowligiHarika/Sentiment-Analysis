@@ -1,5 +1,7 @@
 # Sentiment Analysis
 
+**Live demo:** https://sentiment-analysis-demo-c102.onrender.com
+
 Binary sentiment classification using a tiny demonstration dataset. No neutral class or measured real-world accuracy.
 
 ## Windows setup
